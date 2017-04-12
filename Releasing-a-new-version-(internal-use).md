@@ -5,13 +5,13 @@ To release a new version of formula parser:
 
 1) Put all changes you consider ready for release to `develop` branch.
 
-2) Make sure that you've installed the newest modules' versions. You can do so by updating modules via `npm update`.
+2) Make sure that you've installed the newest modules' versions. You can do so by updating modules via `npm update` or `yarn upgrade-interactive`.
 
 3) Make sure that you are logged as a valid user by typing:
 ```bash
 npm whoami
 ```
-If you are logged as `handsoncode` then you can generate release.
+If you are logged then you can generate the release.
 
 4) Generate new release:
 ```bash
